@@ -3,3 +3,12 @@ Es werden sowohl neue Daten hinzugefügt, als auch bestehende Daten aktualisiert
 
 Die Voraussetzungen basieren auf der Datenlage in den zu importierenden Daten im Efc-Format und der MAGELLAN-Datenstruktur und
 varrieren nach zu importierender Tabelle, welche auf den folgenden Seiten weiter erläutert werden.
+
+## Legende
+
+Spalte   | Bedeutung
+-------- | ---------
+Ecf      | Name der Spalte in der Ecf-Kopfzeile, beschreibt die Daten an der Position (Kopfzeile = 1. Zeile in der Datei)
+Typ      | Welcher Art (Text, Nummer, Datum, etc.) ist der Wert
+Typ*     | Das Sternchen gibt an, dass der Wert (verplichtend!!) vorhanden sein muss
+MAGELLAN | Feld in der MAGELLAN Tabelle in der die Daten geschrieben werden
