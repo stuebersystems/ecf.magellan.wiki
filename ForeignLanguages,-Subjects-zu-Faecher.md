@@ -10,7 +10,7 @@ Ecf          | Typ    | MAGELLAN
 Id           | text   | -
 Code         | text*  | Kürzel
 Name         | text   | Bezeichnung
--            | number | Kategorie
+\-           | number | Kategorie
 
 ## Erkennung und Unterscheidung
 
