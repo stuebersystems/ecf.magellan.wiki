@@ -7,7 +7,7 @@ Ecf           | MAGELLAN
 Ecf          | Typ   | MAGELLAN
 ------------ | ----- | --------
 Id           | text  | -
-Code         | text  | Kürzel
+Code         | text* | Kürzel
 InternalCode | text  | Schluessel
 Name         | text  | Bezeichnung
 
