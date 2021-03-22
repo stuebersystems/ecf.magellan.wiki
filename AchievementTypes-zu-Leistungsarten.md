@@ -23,4 +23,4 @@ Ist der Wert in MAGELLAN vorhanden wird aktualisiert, ansonsten hinzugefügt.
 
 ## Besonderheiten
 
-Ist Das Feld `Art` nicht im Quellformat vorhanden wird der Standardwert `0 = Schriftlich` genommen.
+Ist das Feld `Art` nicht im Quellformat vorhanden wird der Standardwert `0 = Schriftlich` genommen.
