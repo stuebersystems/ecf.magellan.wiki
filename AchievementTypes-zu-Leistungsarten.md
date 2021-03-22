@@ -4,12 +4,12 @@ Ecf                | MAGELLAN
 
 ## Zuordnung der Felder
 
-Ecf     | Typ     | MAGELLAN
-------- | ------- | --------
-Id      | text    | -
-Code    | text    | Kürzel
-Name    | date*   | Bezeichnung
-Section | number* | Art
+Ecf      | Typ     | MAGELLAN
+-------- | ------- | --------
+Id       | text    | -
+Code     | text    | Kürzel
+Name     | date*   | Bezeichnung
+Category | number* | Art
 
 
 ## Erkennung und Unterscheidung
