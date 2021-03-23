@@ -1,0 +1,52 @@
+<table>
+    <thead>
+        <tr>
+            <th>Ecf</th>
+            <th>MAGELLAN</th>            
+        </tr>
+    </thead>
+    <tbody>
+        <tr>            
+            <td rowspan=3><code>SchoolClasses</code></td>
+        </tr>
+        <tr>
+            <td>Klassen</td>
+        </tr>
+        <tr>            
+            <td>KlassenZeitraeume</td>
+        </tr>        
+    </tbody>
+</table>
+
+## Zuordnung der Felder zu Klassen
+
+Ecf          | Typ     | MAGELLAN
+------------ | ------- | --------
+Id           | text*   | GUIDExtern
+Code         | text*   | Kürzel
+ClassType    | number* | Klassenart
+GradeType    | number* | Notenart
+
+## Zuordnung der Felder zu KlassenZeitraeume
+
+Ecf          | Typ     | MAGELLAN
+------------ | ------- | --------
+Id           | text*   | GUIDExtern
+Code         | text*   | Kürzel
+
+## Erkennung und Unterscheidung
+
+### Klassen, KlassenZeitraeume
+
+Ein Datensatz wird anhand des Wertes `GUIDExtern` erkannt. 
+Ist dieser Wert in MAGELLAN vorhanden wird aktualisiert, ansonsten hinzugefügt.
+
+## Felder für die Aktualisierung
+
+### Klassen
+
+`Bezeichnung, Klassenart, Notenart`
+
+### KlassenZeitraeume
+
+Werden nicht aktualisiert, da sie auf den Informationen der Klasse basieren und abbilden in welchem Zeitraum (Schulhalbjahr) sie die Klasse befindet.
