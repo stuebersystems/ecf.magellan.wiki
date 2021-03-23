@@ -20,12 +20,12 @@
 
 ## Zuordnung der Felder zu Klassen
 
-Ecf          | Typ     | MAGELLAN
------------- | ------- | --------
-Id           | text*   | GUIDExtern
-Code         | text*   | Kürzel
-ClassType    | number* | Klassenart
-GradeType    | number* | Notenart
+Ecf               | Typ     | MAGELLAN
+----------------- | ------- | --------
+Id                | text*   | GUIDExtern
+Code              | text*   | Kürzel
+SchoolClassTypeId | number* | Klassenart
+GradeSystemId     | number* | Notenart
 
 ## Zuordnung der Felder zu KlassenZeitraeume
 
