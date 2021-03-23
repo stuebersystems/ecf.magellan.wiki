@@ -82,10 +82,10 @@ Sind beide Werte in MAGELLAN vorhanden wird aktualisiert, ansonsten erhalten Sie
 
 ## Felder für die Aktualisierung
 
-`Fremdsprache1, Fremdsprache1Von, Fremdpsprache1Bis`
-`Fremdsprache2, Fremdsprache2Von, Fremdpsprache2Bis`
-`Fremdsprache3, Fremdsprache3Von, Fremdpsprache3Bis`
-`Fremdsprache4, Fremdsprache4Von, Fremdpsprache4Bis`
+* `Fremdsprache1, Fremdsprache1Von, Fremdpsprache1Bis`
+* `Fremdsprache2, Fremdsprache2Von, Fremdpsprache2Bis`
+* `Fremdsprache3, Fremdsprache3Von, Fremdpsprache3Bis`
+* `Fremdsprache4, Fremdsprache4Von, Fremdpsprache4Bis`
 
 ## Besonderheiten
 
