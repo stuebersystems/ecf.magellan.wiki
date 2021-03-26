@@ -10,7 +10,7 @@ Id                      | text    | -                  | -
 SchoolTermId            | text*   | Zeitraum           | Verweis auf `Zeitraeume` (Berechnet)
 SchoolClassId           | text*   | Klasse             | Verweis auf `Klassen` (GUIDExtern)
 StudentId               | text*   | Schueler           | Verweis auf `Schueler` (GUIDExtern) 
--                       | number* | SchuelerZeitraumID | Berechnet sich aus `Zeitraum, Klasse, Schueler`
+\-                      | number* | SchuelerZeitraumID | Berechnet sich aus `Zeitraum, Klasse, Schueler`
 SubjectId               | text*   | Fach               | Verweis auf `Faecher` (Kuerzel) 
 CourseNo                | text    | Kursnummer         | -
 CourseTypeId            | text    | Unterrichtsart     | Verweis auf `Unterrichtsarten` (Kuerzel)
