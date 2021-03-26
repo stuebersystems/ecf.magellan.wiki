@@ -10,7 +10,7 @@ Spalte       | Bedeutung
 ------------ | ---------
 Ecf          | Name der Spalte in der Ecf-Kopfzeile, beschreibt die Daten an der Position (Kopfzeile = 1. Zeile in der Datei)
 Typ          | Welcher Art (Text, Nummer, Datum, etc.) ist der Wert
-Typ*         | Das Sternchen gibt an, dass der Wert (verplichtend!!) vorhanden sein muss
+Typ*         | Das Sternchen gibt an, dass der Wert (verpflichtend!!) vorhanden sein muss
 MAGELLAN     | Feld in der MAGELLAN Tabelle in der die Daten geschrieben werden
 Beschreibung | Zusätzliche Informationen
 
@@ -57,6 +57,6 @@ Database   | Der lokale Pfad zur Datenbankdatei auf dem Rechner, auf dem die Dat
 
 Aufruf von der Kommandozeile:
 
-dotnet C:\ProgramData\Stueber Systems\Ecf-Tools\ecf-magellan.dll import -c "c:\magellan-import\import.json"
+`dotnet C:\ProgramData\Stueber Systems\Ecf-Tools\ecf-magellan.dll import -c "c:\magellan-import\import.json"`
 
 Es wird in die, in der Konfigurationsdatei angegebene Datenbank importiert.
