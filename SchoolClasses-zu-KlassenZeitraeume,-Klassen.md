@@ -22,8 +22,9 @@
 
 Ecf               | Typ     | MAGELLAN
 ----------------- | ------- | --------
-Id                | text*   | GUIDExtern
+FederationId      | text*   | GUIDExtern
 Code              | text*   | Kürzel
+Name              | text    | Langname1
 SchoolClassTypeId | number* | Klassenart
 GradeSystemId     | number* | Notenart
 
@@ -32,14 +33,16 @@ GradeSystemId     | number* | Notenart
 Ecf          | Typ     | MAGELLAN
 ------------ | ------- | --------
 Id           | text*   | GUIDExtern
-Code         | text*   | Kürzel
 
 ## Erkennung und Unterscheidung
 
 ### Klassen, KlassenZeitraeume
 
-Ein Datensatz wird anhand des Wertes `GUIDExtern` erkannt. 
+Ein Klassen Datensatz wird anhand des Wertes `FederationId` erkannt. 
 Ist dieser Wert in MAGELLAN vorhanden wird aktualisiert, ansonsten hinzugefügt.
+
+Ein KlassenZeitraum Datensatz wird anhand des Wertes `Id` erkannt.
+Ist dieser Wert nicht in MAGELLAN vorhanden wird hinzugefügt.
 
 ## Felder für die Aktualisierung
 
@@ -49,4 +52,4 @@ Ist dieser Wert in MAGELLAN vorhanden wird aktualisiert, ansonsten hinzugefügt.
 
 ### KlassenZeitraeume
 
-Werden nicht aktualisiert, da sie auf den Informationen der Klasse basieren und abbilden in welchem Zeitraum (Schulhalbjahr) sie die Klasse befindet.
+Werden nicht aktualisiert, da sie auf den Informationen der Klasse basieren und abbilden in welchem Zeitraum (Schulhalbjahr) sich die Klasse befindet.
